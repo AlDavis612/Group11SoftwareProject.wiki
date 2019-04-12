@@ -4,7 +4,7 @@ Web URL: https://imagineimageprocessing.appspot.com
 
 Updated UCDs:
 
-[UC Log In and Upload](MarkdownUCD/UCLogInUpload.md)
+[UC Log In and Upload](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/MarkdownUCD/UCLogInUpload.md)
 
 [UC Editor Review](MarkdownUCD/UCEditorReview.md)
 
