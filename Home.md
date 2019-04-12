@@ -10,5 +10,6 @@ Updated UCDs:
 
 [UC Image Quality Assessment](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/MarkdownUCD/UCImageQualityAssessment.md)
 
-Design Document:
+Design Document listed 
 [Here](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/DesignDocumnetSp1.md)
+Stubs listed [Here](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/Stubs/STUBS.py)
