@@ -1,8 +1,8 @@
-Welcome to the Group11SoftwareProject wiki!
+# Welcome to the Group11SoftwareProject wiki!
 
-Web URL: https://imagineimageprocessing.appspot.com
+### Web URL: https://imagineimageprocessing.appspot.com
 
-Updated UCDs:
+### Updated UCDs:
 
 [UC Log In and Upload](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/MarkdownUCD/UCLogInUpload.md)
 
@@ -10,11 +10,11 @@ Updated UCDs:
 
 [UC Image Quality Assessment](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/MarkdownUCD/UCImageQualityAssessment.md)
 
-Design Document listed 
+### Design Document listed 
 [Here](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/DesignDocumnetSp1.md)
 
-Stubs listed [Here](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/Stubs/STUBS.py)
+### Stubs listed [Here](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/Stubs/STUBS.py)
 
-Database Schema listed [Here](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/DatabaseSchema/DatabaseCode.sql)
+### Database Schema listed [Here](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/DatabaseSchema/DatabaseCode.sql)
 
-Language Requirments listed [Here](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/LanguageRequirements/Language_Requirements.txt)
+### Language Requirments listed [Here](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/LanguageRequirements/Language_Requirements.txt)
