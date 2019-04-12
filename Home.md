@@ -14,3 +14,5 @@ Design Document listed
 [Here](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/DesignDocumnetSp1.md)
 
 Stubs listed [Here](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/Stubs/STUBS.py)
+
+Language Requirments listed [Here](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/LanguageRequirements/Language_Requirements.txt)
