@@ -15,4 +15,6 @@ Design Document listed
 
 Stubs listed [Here](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/Stubs/STUBS.py)
 
+Database Schema listed [Here](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/DatabaseSchema/DatabaseCode.sql)
+
 Language Requirments listed [Here](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/LanguageRequirements/Language_Requirements.txt)
