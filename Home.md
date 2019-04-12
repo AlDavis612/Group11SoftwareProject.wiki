@@ -10,11 +10,11 @@
 
 [UC Image Quality Assessment](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/MarkdownUCD/UCImageQualityAssessment.md)
 
-### Design Document listed 
-[Here](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/DesignDocumnetSp1.md)
+### Other Information
+[Design Document](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/DesignDocumnetSp1.md)
 
-### Stubs listed [Here](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/Stubs/STUBS.py)
+[Stubs](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/Stubs/STUBS.py)
 
-### Database Schema listed [Here](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/DatabaseSchema/DatabaseCode.sql)
+[Database Schema](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/DatabaseSchema/DatabaseCode.sql)
 
-### Language Requirments listed [Here](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/LanguageRequirements/Language_Requirements.txt)
+[Language Requirments](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/LanguageRequirements/Language_Requirements.txt)
