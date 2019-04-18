@@ -1,6 +1,6 @@
 # Welcome to the Group11SoftwareProject wiki!
 
-### Web URL: https://imagineimageprocessing.appspot.com
+### Web URL: https://rjiimageprocessing.appspot.com
 
 ### Functional Requirements
 1. Log in and upload Use Case
