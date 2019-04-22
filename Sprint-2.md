@@ -28,5 +28,9 @@ The user can view the images and there associated rank but can not delete them y
 * [Design Document](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/DesignDocumnetSp1.md)
 
 ## Development Issues User Case Image Browser
-Our team is having trouble getting the ranks back from the Idealo Image Quality Assessment Algorithm, we all attended office hours on Friday April 19, 2019. It seems to send back bogus data for the rankings, everything else works perfect, the images get uploaded and stored, the user is allowed to see the image name with the ranking associated with it. The User is also allowed to upload a file as well as individual photos. The only problem is the ranking that is returned.   
+Our team is having trouble getting the ranks back from the Idealo Image Quality Assessment Algorithm, we all attended office hours on Friday April 19, 2019. It seems to send back bogus data for the rankings, everything else works perfect, the images get uploaded and stored, the user is allowed to see the image name with the ranking associated with it. The User is also allowed to upload a file as well as individual photos. The only problem is the ranking that is returned.
+
+## Unit Testing
+
+* We tested the upload function with multiple pictures, it takes longer to process the more pictures you have but the are stored into the server.    
 
