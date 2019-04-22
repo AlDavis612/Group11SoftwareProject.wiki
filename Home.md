@@ -1,6 +1,6 @@
 # Welcome to the Group11SoftwareProject wiki!
 
-### Web URL: https://rjiimageprocessing.appspot.com
+### Web URL: http://ec2-3-91-221-41.compute-1.amazonaws.com
 
 ### Functional Requirements
 1. Log in and upload Use Case
