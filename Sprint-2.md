@@ -15,7 +15,7 @@ Everything is done we just need to add the login function.
 ![](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/MarkdownUCD/LogIn_UploadUCDUpdate.png)
 ### Image assessment（Done）
 ![](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/MarkdownUCD/UCDimageQ.png)
-### Image Browser(Inprogress)
+### Image Browser(Inprogress(see "Development Issues User Case Image Browser" below for more explanation)
 The user can view the images and there associated rank but can not delete them yet will add functionality later.
 ![](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/MarkdownUCD/EditorUseCaseUpdate.png)
 ## ERD-(Updated table Images)
@@ -27,6 +27,6 @@ The user can view the images and there associated rank but can not delete them y
 
 * [Design Document](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/DesignDocumnetSp1.md)
 
-## Development Issues
+## Development Issues User Case Image Browser
 Our team is having trouble getting the ranks back from the Idealo Image Quality Assessment Algorithm, we all attended office hours on Friday April 19, 2019. It seems to send back bogus data for the rankings, everything else works perfect, the images get uploaded and stored, the user is allowed to see the image name with the ranking associated with it. The User is also allowed to upload a file as well as individual photos. The only problem is the ranking that is returned.   
 
