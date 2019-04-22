@@ -21,7 +21,7 @@ The user can view the images and there associated rank but can not delete them y
 ## ERD-(Updated table Images)
 ![](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/ERDiagram/ERD-update.PNG)
 ## DDL
-[database schema](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/DatabaseSchema/DatabaseCode.sql)
+* [database schema](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/DatabaseSchema/DatabaseCode.sql)
 
 ## Design Document
 
