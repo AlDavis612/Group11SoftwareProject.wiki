@@ -6,6 +6,10 @@ http://ec2-3-91-221-41.compute-1.amazonaws.com
 
 * (Path to code file)
 
+## Brief Status Update
+Most of the functionality to our web application is complete, we need just need to add login page and fix the bug that retrieves our ranks from the system. Once thats fixed we need to add the option for deletion for the user and updated the CSS/HTML for the page.
+
+
 ## User interface
 ### Main page
 ![Main page](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/Screen%20Shot%202019-04-22%20at%204.14.48%20PM.png)
