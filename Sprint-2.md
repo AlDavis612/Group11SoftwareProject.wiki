@@ -45,5 +45,6 @@ Our team is having trouble getting the ranks back from the Idealo Image Quality 
 
 ## Unit Testing (completed)
 
-* We tested the upload function with multiple pictures, it takes longer to process the more pictures you have but the are stored into the server.    
+* We tested the upload function with multiple pictures, it takes longer to process the more pictures you have but they are stored into the server. 
+* We tested the file types accepted, we sent the algorithm files outside of the files allowed and created and error to send to the user.
 
