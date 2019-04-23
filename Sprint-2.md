@@ -4,10 +4,10 @@ http://ec2-3-91-221-41.compute-1.amazonaws.com
 
 ## Backlog Code
 
-* (Path to code file)
+* [Upload.php](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/upload.php)
 
 ## Brief Status Update
-Most of the functionality to our web application is complete, we need just need to add login page and fix the bug that retrieves our ranks from the system. Once thats fixed we need to add the option for deletion for the user and updated the CSS/HTML for the page.
+Most of the functionality to our web application is complete, we need just need to add a login page and fix the bug that retrieves our ranks from the system. Once that's fixed we need to add the option for deletion for the user and updated the CSS/HTML for the page.
 
 
 ## User interface
@@ -15,7 +15,10 @@ Most of the functionality to our web application is complete, we need just need 
 ![Main page](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/Screen%20Shot%202019-04-22%20at%204.14.48%20PM.png)
 
 ### Upload page
+![Upload](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/Screen%20Shot%202019-04-22%20at%204.15.51%20PM.png)
 
+### About Us
+![About us](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/Screen%20Shot%202019-04-22%20at%204.15.11%20PM.png)
 
 ## Use Cases
 ### User upload（Inprogress）
@@ -36,7 +39,7 @@ The user can view the images and there associated rank but can not delete them y
 * [Design Document](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/DesignDocumnetSp1.md)
 
 ## Development Issues User Case Image Browser
-Our team is having trouble getting the ranks back from the Idealo Image Quality Assessment Algorithm, we all attended office hours on Friday April 19, 2019. It seems to send back bogus data for the rankings, everything else works perfect, the images get uploaded and stored, the user is allowed to see the image name with the ranking associated with it. The User is also allowed to upload a file as well as individual photos. The only problem is the ranking that is returned.
+Our team is having trouble getting the ranks back from the Idealo Image Quality Assessment Algorithm, we all attended office hours on Friday, April 19, 2019. It seems to send back bogus data for the rankings, everything else works perfect, the images get uploaded and stored, the user is allowed to see the image name with the ranking associated with it. The User is also allowed to upload a file as well as individual photos. The only problem is the ranking that is returned.
 
 ## Unit Testing (future)
 
@@ -46,5 +49,5 @@ Our team is having trouble getting the ranks back from the Idealo Image Quality 
 ## Unit Testing (completed)
 
 * We tested the upload function with multiple pictures, it takes longer to process the more pictures you have but they are stored into the server. 
-* We tested the file types accepted, we sent the algorithm files outside of the files allowed and created and error to send to the user.
+* We tested the file types accepted, we sent the algorithm files outside of the files allowed and created an error to send to the user.
 
