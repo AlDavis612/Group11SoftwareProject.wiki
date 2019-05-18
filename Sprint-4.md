@@ -16,6 +16,10 @@ http://ec2-3-91-221-41.compute-1.amazonaws.com
 
 - [Code](https://github.com/AlDavis612/Group11SoftwareProject/tree/master/RJIWebCode)
 
+## Readme File
+
+- [README.MD](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/README.md)
+
 ## Developer Instructions
 
 - [Instructions](https://github.com/AlDavis612/Group11SoftwareProject/blob/master/developer-instructions.md)
